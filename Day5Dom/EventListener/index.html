@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1 >Hello bacho</h1>
+
+
+    <p id="js"></p>
+
+<p id="pss">Hiiiiii</p>
+
+
+
+
+    <button  id="jss"  onclick="hey()">hello</button>
+
+    <script>
+ 
+    function hi(){
+        document.getElementById("pss").innerText = "Hello";
+        document.getElementById("pss").style.color="pink"
+    }
+   
+    let test = document.getElementById("pss");
+    test.addEventListener("click",hi)
+
+
+        
+
+        function hello(){
+            document.getElementById("js").innerText="Namaste bacho";
+
+        }
+
+        document.addEventListener("click",hello);
+
+
+
+          
+        function hey(){
+            document.getElementById("jss").innerText="Namaste";
+            document.getElementById("jss").style.color="red";
+            document.getElementById("jss").style.backgroundColor="black";
+            document.getElementById("jss").style.padding="16px";
+            document.getElementById("jss").style.border="2px solid black"
+
+        }
+
+
+
+
+
+        // const btn = document.getElementById("jss")
+
+
+        // btn.addEventListener("click",hey)
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
